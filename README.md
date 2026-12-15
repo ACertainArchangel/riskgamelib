@@ -1,10 +1,18 @@
+# riskgamelib
+
 riskgamelib is a stripped down python module that runs on a modified version of the logic of AndreasThinks/ai-at-risk. It is intended to provide a high-level way to manage risk games programatically, and to make optional/external many expensive features like fastapi, LLM API management, persistance, and rendering to a map.
 
 ## Install
 
 Requires Python 3.11+ and numpy (installed automatically).
 
-From GitHub:
+From PyPI:
+
+```bash
+pip install riskgamelib
+```
+
+Latest from GitHub:
 
 ```bash
 pip install git+https://github.com/ACertainArchangel/riskgamelib.git
@@ -95,4 +103,4 @@ webbrowser.open_new_tab(map_path.as_uri())
 
 ## License
 
-MIT; see [LICENSE](LICENSE). riskgamelib is adapted from [AndreasThinks/ai-at-risk](https://github.com/AndreasThinks/ai-at-risk) (MIT, Copyright (c) 2025 Andreas Varotsis).
+MIT; see [LICENSE](https://github.com/ACertainArchangel/riskgamelib/blob/main/LICENSE). riskgamelib is adapted from [AndreasThinks/ai-at-risk](https://github.com/AndreasThinks/ai-at-risk) (MIT, Copyright (c) 2025 Andreas Varotsis).

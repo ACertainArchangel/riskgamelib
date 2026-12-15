@@ -7,3 +7,4 @@ dist/
 saved_map_renders/
 .venv/
 venv/
+.env
